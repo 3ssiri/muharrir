@@ -2,7 +2,9 @@
 # Source: .github/workflows/ci.yml
 #
 # Changes made:
-# - Changed runs-on to "depot-ubuntu-latest" (3 jobs)
+# - Changed runs-on from "ubuntu-22.04" to "depot-ubuntu-latest" in job "secrets"
+# - Changed runs-on from "ubuntu-22.04" to "depot-ubuntu-latest" in job "web"
+# - Changed runs-on from "ubuntu-22.04" to "depot-ubuntu-latest" in job "rust"
 
 name: CI
 
